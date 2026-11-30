@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="S Adithya">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S Adithya — Engineer, Builder, Student of History</title>
+<link rel="icon" href="A.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+Tamil:wght@600&family=Noto+Serif+Devanagari:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--nox:#0d1321;--vel:#e8dcc0;--ink:#1c1814;--gold:#c8a04a;--red:#a8362a;--ver:#5fa595;--D:Cinzel,"Noto Serif Tamil","Noto Serif Devanagari",Georgia,serif;--B:"EB Garamond","Noto Serif Tamil","Noto Serif Devanagari",Georgia,serif;--M:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font:19px/1.65 var(--B);background:var(--nox)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.d{--bg:var(--nox);--fg:#eadfc6;--mu:#a7a28c;--ln:#c8a04a55;--ac:var(--gold);--tc:var(--ver)}
+.p{--bg:var(--vel);--fg:var(--ink);--mu:#5a5043;--ln:#1c181440;--ac:var(--red);--tc:#2b6556}
+section,header,footer,.vy{background:var(--bg);color:var(--fg)}
+section,header,footer{padding:84px max(22px,calc(50% - 480px))}
+header{display:grid;gap:44px;align-items:center;padding-top:140px}
+footer{padding-block:48px}
+.mu{color:var(--mu)}
+nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;gap:2px;padding:9px 18px;background:#0d1321ee;border-bottom:1px solid #c8a04a55;overflow-x:auto;font:500 13px var(--D);letter-spacing:.1em}
+nav a{padding:6px 11px;color:#a7a28c;white-space:nowrap}
+nav a:hover,nav a.on{color:var(--gold)}
+nav a:first-child{margin-right:auto;color:var(--gold);font-weight:700}
+h1{font:700 clamp(46px,9.5vw,100px)/1 var(--D);letter-spacing:.06em;text-shadow:0 2px 0 #000a,0 -1px 0 #fff2}
+h2{font:700 clamp(30px,5vw,46px)/1.1 var(--D);letter-spacing:.07em;margin-bottom:36px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px}
+h2 b{font-weight:500;color:var(--ac)}
+h2 small{font:italic 400 19px var(--B);letter-spacing:0;color:var(--mu)}
+h3{font:700 22px/1.2 var(--D);letter-spacing:.05em}
+h3 small{display:block;font:italic 400 16px var(--B);letter-spacing:0;color:var(--mu);margin-top:3px}
+.sub{font:italic 400 clamp(21px,3vw,27px)/1.4 var(--B);max-width:32ch;margin:22px 0 30px}
+.q{border-left:3px solid var(--gold);padding:2px 0 2px 20px;max-width:46ch;min-height:120px}
+.q p{font:500 clamp(21px,2.8vw,27px)/1.3 var(--D)}
+.q em{display:block;font-size:18px;color:var(--mu);margin-top:4px}
+.q cite{display:block;font:400 13px var(--M);color:var(--gold);margin-top:8px}
+button{font:500 13px var(--M);color:var(--gold);background:none;border:1px solid var(--gold);padding:7px 14px;margin:14px 0 26px;cursor:pointer}
+button:hover{background:var(--gold);color:var(--nox)}
+.tg{display:flex;flex-wrap:wrap;gap:8px}
+.t{font:400 13px var(--M);border:1px solid var(--ln);padding:3px 10px;color:var(--tc)}
+.pl{border-style:dashed}
+.o{display:grid;gap:40px}
+.pr p+p{margin-top:16px}
+.pr p:first-child::first-letter{float:left;font:700 76px/.82 var(--D);color:var(--ac);padding:6px 10px 0 0}
+.ot{border:4px double var(--ac);padding:24px;align-self:start}
+.ot ul{list-style:none;padding:0;margin:12px 0 22px}
+.ot li{padding:5px 0;border-bottom:1px solid var(--ln)}
+.ch{list-style:none;padding:0;margin-left:8px;border-left:1px solid var(--ac)}
+.ch li{position:relative;padding:0 0 48px 34px}
+.ch li:last-child{padding-bottom:0}
+.ch li::before{content:"";position:absolute;left:-7px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--ac)}
+.ch li:last-child::before{background:var(--ac)}
+.ch h3{font-size:28px;margin:2px 0 10px}
+.ch p{max-width:64ch}
+time{font:500 13px var(--M);color:var(--ac)}
+.c{font:400 14px/1.6 var(--M);color:var(--tc);border-left:2px solid var(--tc);padding-left:14px;margin-top:14px}
+.cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:16px 0}
+.cr div{border:1px solid var(--ln);padding:14px 16px;font-size:16px;line-height:1.5}
+.cr b{display:block;font:600 32px/1.4 var(--D);color:var(--ac)}
+.g2{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.g2>*{border:1px solid var(--ln);border-top:3px solid var(--ac);padding:24px;background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.g2 h3{margin-bottom:10px}
+.g2 .tg{margin-top:14px}
+.g2 p+p{margin-top:6px}
+.yr{display:block;font:700 40px/1 var(--D);color:var(--ac);letter-spacing:.08em;margin-bottom:14px}
+.st{display:inline-block;font:700 12px var(--D);letter-spacing:.12em;padding:3px 9px;border:1.5px solid;margin-bottom:12px;rotate:-2deg}
+.lv{color:var(--tc)}.av{color:#8a6718}.ex{color:var(--red)}
+.bd{background:var(--red);border-color:var(--red);color:#f4e6c8}
+.vy{display:grid;gap:30px;align-items:center;padding:32px;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:5px;margin-bottom:38px}
+.vy h3{font-size:42px;margin:4px 0 12px}
+.vy h3 span{font:600 30px var(--D);color:var(--gold);margin-left:10px}
+.vy svg{width:100%;max-width:300px;margin:auto}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 18px;margin:18px 0;font-size:16px}
+dt{font:500 12px/2.2 var(--M);color:var(--ac)}
+dd{display:flex;flex-wrap:wrap;gap:6px}
+.lk{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.lk a{font:500 13px var(--M);border:1px solid var(--fg);padding:5px 12px}
+.lk a:hover{background:var(--fg);color:var(--bg)}
+.sl{display:inline-flex;align-items:center;gap:10px;font:400 13px var(--M);border:1px dashed var(--ln);padding:7px 14px;color:var(--mu)}
+.sl i,.wx{border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4503f,#8c2b1f)}
+.sl i{width:14px;height:14px}
+.ls{display:grid;gap:14px}
+.ls a{display:flex;align-items:center;gap:16px;border:1px solid var(--ln);padding:16px 20px;font:400 15px var(--M);word-break:break-all}
+.ls a:hover{border-color:var(--gold)}
+.wx{flex:none;width:44px;height:44px;display:grid;place-items:center;font:700 15px var(--D);color:#f2d9b0}
+.vl{font:700 clamp(34px,6vw,56px) var(--D);letter-spacing:.1em;color:var(--gold)}
+.cm{font:400 13px/1.8 var(--M);color:var(--mu);margin:14px 0}
+@media(min-width:820px){header{grid-template-columns:1.3fr .7fr}.o{grid-template-columns:2fr 1fr}.vy{grid-template-columns:1.4fr .6fr}}
+.arch{width:min(100%,320px);margin:auto;text-align:center}
+.arch img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:999px 999px 6px 6px;border:3px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;animation:rise 1.5s cubic-bezier(.2,.7,.2,1) .3s both}
+.arch p{font:500 12px var(--D);letter-spacing:.14em;color:var(--gold);margin-top:24px}
+.ch article:not(.vy){border:1px solid var(--ln);border-top:3px solid var(--ac);padding:24px;background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.ch article:not(.vy) h3{font-size:22px}
+.ch .vy{margin:0}
+.ch li::before{top:24px}
+.t{transition:.2s}.t:hover{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+nav a{transition:color .3s}
+h1{animation:carve 1.6s cubic-bezier(.2,.7,.2,1) both}
+.sub,.q,header .tg{animation:fu .9s ease both}
+.sub{animation-delay:.7s}.q{animation-delay:.95s}header .tg{animation-delay:1.2s}
+.q p,.q em,.q cite{animation:fu .6s ease both}
+.ch li:last-child::before{animation:pl 2.4s ease-out infinite}
+.vy svg path{stroke-dasharray:4 6;animation:fl 1.5s linear infinite}
+.vy circle{transform-box:fill-box;transform-origin:center;animation:nd 3s ease-in-out infinite}
+.vy circle:nth-child(2n){animation-delay:-1s}.vy circle:nth-child(3n){animation-delay:-2s}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@keyframes rise{from{clip-path:inset(100% 0 0);transform:scale(1.08)}to{clip-path:inset(-12px)}}
+@keyframes carve{from{opacity:0;letter-spacing:.3em;filter:blur(6px)}to{opacity:1;letter-spacing:.06em;filter:none}}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}}
+@keyframes pl{0%{box-shadow:0 0 0 0 #a8362a99}100%{box-shadow:0 0 0 14px #a8362a00}}
+@keyframes fl{to{stroke-dashoffset:-20}}
+@keyframes nd{50%{transform:scale(1.18)}}
+main>*{position:relative;isolation:isolate;overflow:hidden}
+main>[data-wm]::before{content:attr(data-wm);position:absolute;left:3vw;top:50%;z-index:-1;font:700 18vw/1 var(--D);color:var(--fg);opacity:.05;white-space:nowrap;pointer-events:none;transform:translate(calc(var(--o,0)*-.25px),-50%)}
+main>hr{border:0;height:20px;background:var(--nox) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12'%3E%3Cpath d='M0 11h4V1h14v7H8V5h5M18 8v3h2' fill='none' stroke='%23c8a04a' stroke-width='1.4'/%3E%3C/svg%3E") 50% 50%/20px 12px repeat-x;animation:mv 3s linear infinite}
+@keyframes mv{to{background-position:calc(50% + 20px) 50%}}
+h1{font-size:clamp(30px,5vw,62px);white-space:nowrap}
+h2 em{font:600 .62em var(--D);color:var(--ac)}
+.arch{width:min(100%,340px)}
+.arch img{aspect-ratio:1;border-radius:4px;object-position:center 25%}
+@keyframes rise{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(-12px)}}
+.ch article{transition:transform .2s}
+.js .rv{opacity:0;transform:translateX(60px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.p button{color:var(--ac);border-color:var(--ac)}
+.p button:hover{background:var(--ac);color:var(--bg)}
+#w{margin-top:8px}
+#w b{display:block;font:600 36px/1.3 var(--D);color:var(--ac);animation:fu .5s ease both}
+#pg{position:fixed;left:0;bottom:0;height:3px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;z-index:9}
+#hint{position:fixed;left:22px;bottom:16px;font:400 12px var(--M);color:var(--gold);z-index:9;transition:opacity .5s;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<script>if('IntersectionObserver'in window)document.documentElement.className='js'</script>
+</head>
+<body>
+<nav aria-label="Sections"><a href="#top">SA</a><a href="#origo">I Origo</a><a href="#studia">II Studia</a><a href="#arma">III Arma</a><a href="#gesta">IV Res Gestae</a><a href="#epistulae">V Epistulae</a></nav>
+<div id="pg"></div><p id="hint">Scroll to explore ↓</p>
+<main>
+
+<header class="d" id="top" data-wm="தமிழ்">
+<div>
+<h1>S ADITHYA</h1>
+<p class="sub">Engineering student. Builder of interfaces and automations. Reader of empires.</p>
+<blockquote class="q" id="q" aria-live="polite"><p>Veni, vidi, vici.</p><em>I came, I saw, I conquered.</em><cite>Julius Caesar, 47 BCE</cite></blockquote>
+<button id="nq" type="button">Next epigraph</button>
+<div class="tg"><span class="t">Frontend</span><span class="t">Python</span><span class="t">SQL</span><span class="t">Zapier</span><span class="t">AI &amp; automation</span></div>
+</div>
+<div class="arch"><img src="img/im.jpeg" alt="Adithya Saravanan"><p>S · ADITHYA · STVDIOSVS · FABER · MMXXVI</p></div>
+</header>
+<hr>
+
+<section class="p" id="origo" data-wm="தோற்றம்">
+<h2><b>I</b>Origo<em lang="ta" title="thotram: origin">தோற்றம்</em><small>who is writing</small></h2>
+<div class="o">
+<div class="pr">
+<p>I study Computer Science &amp; Business Systems at RMK Engineering College, Chennai, and I'm still working out how software actually gets built.</p>
+<p>Alongside coursework I'm teaching myself front-end development, from layout and Flexbox to JavaScript and React, by shipping small, real projects instead of only reading about them.</p>
+<p>I'm drawn to product thinking and business strategy: how a well-designed system scales, whether it is a codebase or an empire.</p>
+<p>Early in my degree, I treat every project as a campaign. Each one sharpens my full-stack skills and my AI and automation interests on the way to becoming a tech-driven builder and entrepreneur.</p>
+</div>
+<aside class="ot">
+<h3>Otium<small>leisure</small></h3>
+<ul><li>Football</li><li>Reading books, and history</li><li>Cycling</li><li>Learning new skills</li><li>Movies, series &amp; shows</li></ul>
+<h3>Linguae<small>languages</small></h3>
+<p style="margin-top:10px">English, Tamil, Hindi, German</p>
+<h3 style="margin-top:22px">Sol<small lang="ta">சொல், a word to carry</small></h3>
+<div id="w"><b lang="ta">அறம்</b>aram: virtue, righteous duty</div><button id="nw" type="button">Next word</button>
+</aside>
+</div>
+</section>
+<hr>
+
+<section class="p" id="studia" data-wm="கல்வி">
+<h2><b>II</b>Studia<em lang="ta" title="kalvi: learning">கல்வி</em><small>cursus honorum, the path so far</small></h2>
+<div class="g2">
+<article><b class="yr">MMXXVI</b><h3>Higher Secondary, Class 12<small>Completed 2026</small></h3><p>SKNS PMC Vivekananda Vidyalaya Junior College, Perambur, Chennai</p><p class="mu">Physics, Chemistry, Mathematics, Computer Science</p></article>
+<article><b class="yr">MMXXVI</b><h3>Engineering, Computer Science &amp; Business Systems<small>Admitted 2026</small></h3><p>RMK Engineering College, Kaverapettai, Chennai</p></article>
+</div>
+</section>
+<hr>
+
+<section class="d" id="arma" data-wm="படை">
+<h2><b>III</b>Arma<em lang="ta" title="padaikkalam: arsenal">படைக்கலம்</em><small>the kit I march with</small></h2>
+<div class="g2">
+<div><h3>Acies<small>languages, the front line</small></h3><div class="tg"><span class="t">HTML</span><span class="t">CSS (Flexbox)</span><span class="t">JavaScript</span><span class="t">Python</span><span class="t">SQL</span><span class="t">ReactJS</span><span class="t">C/C++</span></div></div>
+<div><h3>Impedimenta<small>tools and platforms, the baggage train</small></h3><div class="tg"><span class="t">VS Code</span><span class="t">GitHub</span><span class="t">Zapier</span><span class="t">Py IDLE</span><span class="t">MySQL CLI</span><span class="t">Oracle SQL</span><span class="t">Vite</span><span class="t">FastAPI</span><span class="t">Claude / ChatGPT / Gemini</span></div></div>
+<div><h3>Itinera<small>routes I am taking</small></h3><div class="tg"><span class="t">Full Stack</span><span class="t">Cloud</span><span class="t">AI Concepts</span></div></div>
+<div><h3>Virtutes<small>strengths</small></h3><div class="tg"><span class="t">Problem Solving</span><span class="t">Process Optimization</span><span class="t">Logical Thinking</span></div></div>
+</div>
+</section>
+<hr>
+
+<section class="p" id="gesta" data-wm="செயல்">
+<h2><b>IV</b>Res Gestae<em lang="ta" title="seyalgal: deeds">செயல்கள்</em><small>deeds done, and in progress</small></h2>
+
+<ol class="ch">
+<li><article><span class="st lv">Live</span><h3>Portfolio Website</h3><p>Designed and built from scratch to show my skills and learning journey, now dressed as a history archive.</p><div class="tg"><span class="t">HTML</span><span class="t">CSS</span><span class="t">JavaScript</span></div></article></li>
+<li><article><span class="st av">Active</span><h3>LinkedIn AI Content Agent</h3><p>An AI-assisted system that generates and publishes LinkedIn posts, built for consistency and content quality over time.</p><div class="tg"><span class="t">AI Tools</span><span class="t">Automation Workflows</span></div></article></li>
+<li><article><span class="st ex">Experimental</span><h3>Learning Tracker</h3><p>An automation workflow built to explore process optimization and system design hands-on.</p><div class="tg"><span class="t">AI Tools</span><span class="t">Workflow Logic</span></div><div class="lk"><a href="https://github.com/LuminaLyric/Zapier-Learning-tracker" target="_blank" rel="noopener">GitHub</a></div></article></li>
+<li><article><span class="st lv">Live</span><h3>PitchArena AI</h3><p>An AI startup-pitch game and chatbot, built as a hands-on exercise in prompt engineering and user interaction.</p><div class="tg"><span class="t">AI Tools</span><span class="t">Prompt Engineering</span></div><div class="lk"><a href="https://github.com/LuminaLyric/PitchArena-Ai" target="_blank" rel="noopener">GitHub</a><a href="https://pitch-arena-ai.zapier.app" target="_blank" rel="noopener">Live demo</a></div></article></li>
+<li><article><span class="st lv">Live</span><h3>CarnifreshX</h3><p>A storefront concept for an online meat shop: a clean product layout, a mobile hamburger menu and a responsive grid that holds from phone to desktop.</p><div class="tg"><span class="t">HTML</span><span class="t">Tailwind CSS</span><span class="t">JavaScript</span></div><div class="lk"><a href="https://github.com/LuminaLyric/CarnifreshX" target="_blank" rel="noopener">GitHub</a><a href="https://luminalyric.github.io/CarnifreshX" target="_blank" rel="noopener">Live demo</a></div></article></li>
+<li><article><span class="st lv">Live</span><h3>BookTracker</h3><p>A lightweight web app for logging what you're reading: add titles, mark progress and keep a shelf of finished books in a distraction-free interface.</p><div class="tg"><span class="t">HTML</span><span class="t">CSS</span><span class="t">JavaScript</span></div><div class="lk"><a href="https://github.com/LuminaLyric/BookTracker" target="_blank" rel="noopener">GitHub</a><a href="https://luminalyric.github.io/BookTracker" target="_blank" rel="noopener">Live demo</a></div></article></li>
+<li><article><span class="st lv">Live</span><h3>Lumax</h3><p>A lightweight web app for searching movies and adding them to your favourites.</p><div class="tg"><span class="t">HTML</span><span class="t">CSS</span><span class="t">ReactJs</span></div><div class="lk"><a href="https://github.com/LuminaLyric/Lumax" target="_blank" rel="noopener">GitHub</a><a href="https://lumax-ten.vercel.app/" target="_blank" rel="noopener">Live demo</a></div></article></li>
+<li><article class="vy d" id="vyuha">
+<div>
+<span class="st bd">Under construction</span>
+<h3>VYUHA<span lang="sa">व्यूह</span></h3>
+<p>Sanskrit for a battle formation, as in the Chakravyuha. An investigation platform that links people, places and evidence into a graph, plots them on a map, and will use LLMs to help read it all.</p>
+<dl>
+<dt>Frontend</dt><dd><span class="t">React.js</span><span class="t">JavaScript</span><span class="t">HTML5</span><span class="t">CSS3</span><span class="t">JSX</span><span class="t">Vite</span></dd>
+<dt>Backend</dt><dd><span class="t">Python</span><span class="t">FastAPI</span></dd>
+<dt>Database</dt><dd><span class="t">Oracle SQL</span></dd>
+<dt>Graph viz</dt><dd><span class="t">Cytoscape.js</span></dd>
+<dt>Geospatial</dt><dd><span class="t">Leaflet.js</span><span class="t">OpenStreetMap (OSM)</span></dd>
+<dt>AI</dt><dd><span class="t pl">LLMs (planned)</span></dd>
+<dt>Dev tools</dt><dd><span class="t">VS Code</span><span class="t">Node.js</span><span class="t">npm</span><span class="t">Git</span><span class="t">GitHub</span></dd>
+</dl>
+<div class="lk"><span class="sl"><i></i>GitHub, sealed until ready</span><span class="sl"><i></i>Live demo, sealed until ready</span></div>
+<!-- When VYUHA is ready, swap each span above for: <a href="URL" target="_blank" rel="noopener">GitHub</a> and <a href="URL" target="_blank" rel="noopener">Live demo</a> -->
+</div>
+<svg viewBox="0 0 300 300" role="img" aria-label="Sketch of an entity graph"><path d="M150 150L62 72M150 150L238 58M150 150L252 172M150 150L168 258M150 150L48 196M62 72L48 196M238 58L252 172M252 172L168 258" stroke="#c8a04a99" fill="none"/><g fill="#0d1321" stroke="#c8a04a" stroke-width="1.5"><circle cx="150" cy="150" r="22"/><circle cx="62" cy="72" r="14"/><circle cx="238" cy="58" r="14"/><circle cx="252" cy="172" r="14"/><circle cx="168" cy="258" r="14"/><circle cx="48" cy="196" r="14" stroke="#d4513f"/></g><g font-family="IBM Plex Mono,monospace" font-size="9" fill="#a7a28c" text-anchor="middle"><text x="150" y="154" fill="#c8a04a">case</text><text x="62" y="98">person</text><text x="238" y="84">place</text><text x="252" y="198">evidence</text><text x="168" y="284">event</text><text x="48" y="222">org</text></g></svg>
+</article></li>
+</ol>
+</section>
+<hr>
+
+<section class="d" id="epistulae" data-wm="ஓலை">
+<h2><b>V</b>Epistulae<em lang="ta" title="olai: a letter on a palm leaf">ஓலை</em><small>write to me, and let's build something</small></h2>
+<p class="mu" style="margin:-14px 0 28px">Open to internships and collaborations.</p>
+<div class="ls">
+<a href="mailto:adithya.k.saravanan@gmail.com"><i class="wx">@</i>adithya.k.saravanan@gmail.com</a>
+<a href="https://www.linkedin.com/in/adithya-saravanan" target="_blank" rel="noopener"><i class="wx">in</i>linkedin.com/in/adithya-saravanan</a>
+<a href="https://github.com/LuminaLyric" target="_blank" rel="noopener"><i class="wx">G</i>github.com/LuminaLyric</a>
+</div>
+</section>
+<hr>
+
+<footer class="d">
+<p class="vl">Vale.</p>
+<p class="cm">(main) commit a1d1thya<br>Author: S Adithya &lt;adithya.k.saravanan@gmail.com&gt;<br>"Always learning, always building."</p>
+<p class="mu">© 2026 S Adithya. Built from scratch, no template.</p>
+</footer>
+
+</main>
+<script>
+const Q=[["Veni, vidi, vici.","I came, I saw, I conquered.","Julius Caesar, 47 BCE"],["கற்க கசடறக் கற்பவை","Learn flawlessly what is to be learnt.","Thirukkural 391"],["What stands in the way becomes the way.","","Marcus Aurelius, Meditations 5.20"],["முயற்சி திருவினை ஆக்கும்","Effort brings fortune.","Thirukkural 616"],["Impossible n’est pas français.","Impossible is not French.","Napoleon, attributed"],["யாதும் ஊரே யாவரும் கேளிர்","Every town is my town, everyone my kin.","Kaniyan Pungundranar, Purananuru 192"]],q=document.getElementById("q"),M=document.querySelector("main"),P=[...M.querySelectorAll(":scope>header,:scope>section")],L=[...document.querySelectorAll("nav a")],pg=document.getElementById("pg"),hint=document.getElementById("hint"),rm=matchMedia("(prefers-reduced-motion:reduce)").matches;let i=0,k=0,tx=0,raf=0;
+document.getElementById("nq").onclick=()=>{i=(i+1)%Q.length;const[a,b,c]=Q[i];q.innerHTML="<p>"+a+"</p>"+(b?"<em>"+b+"</em>":"")+"<cite>"+c+"</cite>"};
+const W=[["அறம்","aram: virtue, righteous duty"],["முயற்சி","muyarchi: sustained effort"],["கல்வி","kalvi: learning"],["வினை","vinai: deed, work"],["ஆற்றல்","aatral: strength, capability"],["அறிவு","arivu: knowledge, wisdom"],["வெற்றி","vetri: victory"]],w=document.getElementById("w");
+document.getElementById("nw").onclick=()=>{k=(k+1)%W.length;w.innerHTML='<b lang="ta">'+W[k][0]+"</b>"+W[k][1]};
+function up(){const mx=document.documentElement.scrollHeight-innerHeight,y=scrollY,f=innerHeight*.4;pg.style.transform="scaleX("+(mx>0?y/mx:0)+")";P.forEach(p=>{const r=p.getBoundingClientRect();p.style.setProperty("--o",r.top);const a=L.find(l=>l.getAttribute("href")=="#"+p.id);if(a)a.classList.toggle("on",r.top<=f&&r.bottom>f)});hint.style.opacity=y>80?0:1}
+addEventListener("scroll",up,{passive:true});up();
+if(!rm)document.querySelectorAll(".arch img,.ch article:not(.vy)").forEach(t=>{t.addEventListener("pointermove",e=>{const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform="perspective(700px) rotateY("+x*10+"deg) rotateX("+-y*10+"deg)"});t.addEventListener("pointerleave",()=>t.style.transform="")});
+if(document.documentElement.className=="js"){const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1,rootMargin:"0px 0px -6% 0px"});document.querySelectorAll("h2,.pr p,.ot,.g2>*,.ch li,.ls a,.vl,.cm").forEach((e,n)=>{e.classList.add("rv");e.style.setProperty("--d",(n%4)*.09+"s");io.observe(e)})}
+</script>
+</body>
+</html>
