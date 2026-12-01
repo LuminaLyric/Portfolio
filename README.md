@@ -1,60 +1,31 @@
-# 🌐 Personal Portfolio Website
+# 🏛️ Personal Portfolio Website
 
-## 👋 About
-This is my personal portfolio website showcasing my skills, projects, and learning journey in web development, automation, and AI-powered systems.
+A personal portfolio inspired by the grandeur of **Ancient Rome** and the cultural richness of **Tamil heritage**.
 
-It is built as a simple, clean, and responsive website using HTML and CSS.
+I wanted to create something beyond a conventional portfolio — a website that reflects my interest in history, culture, and technology while showcasing my work and personality.
 
----
+## ✨ Features
 
-## 🚀 Features
-- Responsive personal portfolio design  
-- Sections for About Me, Skills, Projects, Education, and Contact  
-- Project showcase with GitHub links  
-- Smooth navigation using anchor links  
-- Clean and minimal UI design  
-
----
+- **Roman & Tamil Aesthetics:** Historical and cultural influences throughout the design.
+- **Responsive Design:** Adapts to desktop, tablet, and mobile screens.
+- **Animations & Transitions:** Smooth visual transitions and interactive animations.
+- **Interactive UI:** Clickable buttons, navigation, hover effects, and dynamic elements.
+- **Modern Layout:** Combines historical inspiration with a contemporary web experience.
 
 ## 🛠️ Tech Stack
-- HTML  
-- CSS (Flexbox, styling, layout design)  
-- Basic responsive design principles  
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎨 Design Philosophy
+
+The idea was to bring two different worlds together — Roman architectural elegance and Tamil cultural identity — and translate them into a modern digital experience.
+
+## 🚀 Purpose
+
+To build a portfolio that is not just a collection of projects, but also a reflection of my interests, creativity, and journey in technology.
 
 ---
 
-## 📁 Project Structure
-index.html → Main webpage  
-Portfolio.css → Styling file  
-img/ → Images (profile, assets)
-
----
-
-## 📌 Projects Included
-- Portfolio Website – My personal website to showcase skills and learning  
-- LinkedIn AI Content Agent – AI-assisted system for content generation and automation  
-- Learning Tracker – Workflow and systems thinking experiment  
-- AI Chatbot Experiment – Basic AI interaction and prompt testing  
-
-
----
-
-## 📫 Contact
-- Email: adithya.k.saravanan@gmail.com  
-- LinkedIn: https://www.linkedin.com/in/adithya-saravanan  
-- GitHub: https://github.com/LuminaLyric  
-
----
-
-## 🧠 Goal
-This project represents my journey toward becoming a tech-driven builder focused on automation, AI systems, and digital product thinking.
-
----
-
-## ⭐ Future Improvements
-- Add JavaScript interactivity  
-- Improve responsive design for mobile  
-- Add animations and UI enhancements  
-- Expand project section with real-world applications
-
-  check it out here----->https://luminalyric.github.io/Portfolio/
+**The past inspires the design. The present builds it.**
